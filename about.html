@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>About · Study Reference</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+  <div class="header">
+    <div class="wrap">
+      <div class="logo">Study Reference</div>
+      <nav><a href="index.html">Home</a> · <a href="about.html">About</a> · <a href="#">Syllabus</a> · <a href="#">Past Papers</a></nav>
+      <div class="search small">Search: <span class="mono">[coming soon]</span></div>
+    </div>
+  </div>
+
+  <div class="layout">
+    <aside class="sidebar">
+      <h4>Overview</h4>
+      <ul>
+        <li><a href="#">Editorial</a></li>
+        <li><a href="#" id="devs-link">Devs</a></li>
+        <li><a href="#">Release Notes</a></li>
+      </ul>
+    </aside>
+
+    <main class="content">
+      <h1>About</h1>
+      <p>This site aggregates study references and daily housekeeping notes.</p>
+
+      <div class="hr"></div>
+      <h2 style="font-size:18px;margin:0 0 8px 0;">Updates (last 2 days)</h2>
+      <div id="updates" class="small">Loading…</div>
+
+      <div style="margin-top:10px">
+        <button class="button" id="comment-btn">Comment</button>
+        <span class="small"> · authentication coming soon</span>
+      </div>
+    </main>
+  </div>
+
+  <!-- Modal placeholder -->
+  <div class="modal" id="modal">
+    <div class="card">
+      <div class="top">
+        <strong>Comment</strong>
+        <button class="button" id="close-modal">Close</button>
+      </div>
+      <div class="notice small">Authentication coming soon. For now this is just a placeholder.</div>
+      <p class="small">No data is sent anywhere from this modal in this version.</p>
+    </div>
+  </div>
+
+  <script src="js/site.js"></script>
+</body>
+</html>
